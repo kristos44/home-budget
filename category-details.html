@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+  <title>Category Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                "colors": {
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary": "#9b4500",
+                    "secondary": "#785a00",
+                    "on-surface": "#1a1c1a",
+                    "surface-container": "#efeeeb",
+                    "surface-bright": "#faf9f6",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#edc157",
+                    "secondary-container": "#ffd167",
+                    "on-surface-variant": "#564338",
+                    "on-tertiary-fixed": "#281235",
+                    "on-secondary-fixed-variant": "#5b4300",
+                    "tertiary-fixed-dim": "#dbbce9",
+                    "tertiary-container": "#bea0cc",
+                    "primary-container": "#ff8c42",
+                    "secondary-fixed": "#ffdf9b",
+                    "on-tertiary-container": "#4d365b",
+                    "surface-tint": "#9b4500",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#6a2d00",
+                    "on-secondary-container": "#765900",
+                    "surface-container-highest": "#e3e2e0",
+                    "surface-dim": "#dbdad7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e9e8e5",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#f5d9ff",
+                    "on-tertiary-fixed-variant": "#553d63",
+                    "primary-fixed": "#ffdbc9",
+                    "outline-variant": "#ddc1b3",
+                    "on-background": "#1a1c1a",
+                    "inverse-on-surface": "#f2f1ee",
+                    "surface-container-low": "#f4f3f1",
+                    "outline": "#897266",
+                    "tertiary": "#6e557c",
+                    "on-primary-fixed": "#331200",
+                    "inverse-primary": "#ffb68d",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-fixed": "#251a00",
+                    "surface": "#faf9f6",
+                    "on-error-container": "#93000a",
+                    "background": "#faf9f6",
+                    "on-primary-fixed-variant": "#763300",
+                    "primary-fixed-dim": "#ffb68d",
+                    "error-container": "#ffdad6"
+                },
+                "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+                },
+                "spacing": {
+                    "margin": "20px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "xl": "32px",
+                    "gutter": "12px",
+                    "md": "16px",
+                    "xs": "4px",
+                    "lg": "24px"
+                },
+                "fontFamily": {
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "label-lg": ["Manrope"],
+                    "display-lg": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "headline-sm": ["Manrope"],
+                    "display-md": ["Manrope"]
+                },
+                "fontSize": {
+                    "body-md": ["15px", { "lineHeight": "20px", "fontWeight": "400" }],
+                    "body-lg": ["17px", { "lineHeight": "24px", "fontWeight": "400" }],
+                    "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                    "display-lg": ["34px", { "lineHeight": "41px", "letterSpacing": "-0.5px", "fontWeight": "700" }],
+                    "label-sm": ["11px", { "lineHeight": "13px", "letterSpacing": "0.5px", "fontWeight": "500" }],
+                    "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                    "display-md": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.4px", "fontWeight": "700" }]
+                }
+            }
+        }
+    }
+  </script>
+  <style>
+    body {
+        -webkit-tap-highlight-color: transparent;
+    }
+    .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+    .pt-safe {
+        padding-top: env(safe-area-inset-top);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col flex items-center justify-center bg-slate-200"><div class="w-[390px] h-[844px] bg-background text-on-background font-body-md flex flex-col relative overflow-hidden shadow-2xl rounded-[3rem] border-[8px] border-slate-900">
+  <!-- TopAppBar -->
+  <header class="flex justify-between items-center px-5 h-16 w-full bg-surface shrink-0 z-50 border-b border-outline-variant/30">
+    <button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container transition-colors active:scale-95 text-primary">
+      <span class="material-symbols-outlined">arrow_back</span>
+    </button>
+    <h1 class="font-headline-sm text-on-background">Food</h1>
+    <button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container transition-colors active:scale-95 text-primary">
+      <span class="material-symbols-outlined">more_vert</span>
+    </button>
+  </header>
+  <main class="flex-1 overflow-y-auto scrollbar-hide pb-20">
+    <!-- Hero Section / Category Summary -->
+    <section class="px-margin pt-xl pb-lg flex flex-col items-center">
+      <div class="relative w-44 h-44 mb-lg flex items-center justify-center">
+        <!-- Circular Progress Ring -->
+        <svg class="absolute inset-0 w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+          <circle class="opacity-20" cx="50" cy="50" fill="none" r="45" stroke="#785a00" stroke-width="8"></circle>
+          <circle cx="50" cy="50" fill="none" r="45" stroke="#9b4500" stroke-dasharray="282.7" stroke-dashoffset="217.6" stroke-linecap="round" stroke-width="8"></circle>
+        </svg>
+        <div class="flex flex-col items-center justify-center z-10 text-center">
+          <span class="font-display-lg text-on-background">23%</span>
+          <span class="font-label-lg text-on-surface-variant uppercase tracking-wider">Used</span>
+        </div>
+      </div>
+      <div class="w-full bg-surface-container-lowest rounded-xl p-md border border-outline-variant/30 shadow-sm">
+        <div class="flex justify-between items-end mb-sm">
+          <div class="flex flex-col">
+            <span class="font-label-lg text-on-surface-variant">Spent</span>
+            <span class="font-headline-sm text-on-background">230 <span class="font-body-md text-on-surface-variant">zł</span></span>
+          </div>
+          <div class="flex flex-col items-end">
+            <span class="font-label-lg text-on-surface-variant">Budget</span>
+            <span class="font-body-lg text-on-background">1000 <span class="font-body-md text-on-surface-variant">zł</span></span>
+          </div>
+        </div>
+        <div class="h-2.5 w-full bg-secondary-container rounded-full overflow-hidden">
+          <div class="h-full bg-primary-container" style="width: 23%;"></div>
+        </div>
+        <p class="font-label-sm text-on-surface-variant mt-sm text-center">770 zł remaining this month</p>
+      </div>
+    </section>
+    <!-- Decorative Image -->
+    <!-- Recent Spending -->
+    <section class="px-margin pb-xl">
+      <h2 class="font-headline-sm text-on-background mb-md">Recent Spending</h2>
+      <div class="flex flex-col gap-sm">
+        <!-- Transaction Item 1 -->
+        <div class="flex items-center justify-between p-md bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm">
+          <div class="flex items-center gap-md">
+            <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+              <span class="material-symbols-outlined">local_grocery_store</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-body-lg text-on-background font-medium">Grocery Store</span>
+              <span class="font-body-md text-on-surface-variant">Today, 14:30</span>
+            </div>
+          </div>
+          <span class="font-body-lg text-on-background font-semibold">-120 zł</span>
+        </div>
+        <!-- Transaction Item 2 -->
+        <div class="flex items-center justify-between p-md bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm">
+          <div class="flex items-center gap-md">
+            <div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+              <span class="material-symbols-outlined">restaurant</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-body-lg text-on-background font-medium">Lunch at Bistro</span>
+              <span class="font-body-md text-on-surface-variant">Yesterday</span>
+            </div>
+          </div>
+          <span class="font-body-lg text-on-background font-semibold">-45 zł</span>
+        </div>
+        <!-- Transaction Item 3 -->
+        <div class="flex items-center justify-between p-md bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm">
+          <div class="flex items-center gap-md">
+            <div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+              <span class="material-symbols-outlined">local_cafe</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-body-lg text-on-background font-medium">Coffee Shop</span>
+              <span class="font-body-md text-on-surface-variant">Oct 12</span>
+            </div>
+          </div>
+          <span class="font-body-lg text-on-background font-semibold">-18 zł</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- BottomNavBar -->
+  <nav class="absolute bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-8 bg-surface border-t border-outline-variant/30">
+    <a class="flex flex-col items-center text-on-surface-variant opacity-60" href="#">
+      <span class="material-symbols-outlined text-2xl">grid_view</span>
+      <span class="font-label-sm mt-1">Dashboard</span>
+    </a>
+    <a class="flex flex-col items-center text-primary" href="#">
+      <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+      <span class="font-label-sm mt-1">Budget</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant opacity-60" href="#">
+      <span class="material-symbols-outlined text-2xl">receipt_long</span>
+      <span class="font-label-sm mt-1">History</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant opacity-60" href="#">
+      <span class="material-symbols-outlined text-2xl">settings</span>
+      <span class="font-label-sm mt-1">Settings</span>
+    </a>
+  </nav>
+</div></body></html>
