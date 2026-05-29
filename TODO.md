@@ -1,5 +1,19 @@
 # TODO
 
+## Supabase: add OTP token to Magic Link email template (blocking sign-in)
+
+The app uses `signInWithOtp` and verifies a 6-digit code, but the default Supabase email template only sends the magic link (`{{ .ConfirmationURL }}`), not the token. Result: emails arrive but contain no code to type in.
+
+**Fix:** Supabase Dashboard → Authentication → Email Templates → **Magic Link** → replace body with something like:
+
+```html
+<h2>Twój kod logowania</h2>
+<p>Twój 6-cyfrowy kod: <strong>{{ .Token }}</strong></p>
+<p>Kod wygaśnie za godzinę.</p>
+```
+
+After this, sign-in works end-to-end on both mobile and web. No code change required.
+
 ## Google OAuth (future)
 
 Switch from Magic Link to Google OAuth when ready.

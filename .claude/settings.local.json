@@ -3,7 +3,10 @@
     "allow": [
       "Bash(not exist *)",
       "Bash(npx tsc *)",
-      "Bash(echo \"EXITCODE=$?\")"
+      "Bash(echo \"EXITCODE=$?\")",
+      "Bash(git rm *)",
+      "Bash(xargs grep -l -i \"auth\\\\|signin\\\\|otp\\\\|email\\\\|supabase\")",
+      "Bash(npx expo *)"
     ]
   }
 }
